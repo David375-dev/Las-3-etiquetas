@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Aprender HTML - Etiqueta FORM</title>
+
+    <style>
+        body {
+            background-color: #eeeeee;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .cabecera {
+            background-color: #222244;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .contenedor {
+            background-color: white;
+            width: 80%;
+            margin: 25px auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .apartado {
+            background-color: #eeeeff;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #222244;
+        }
+
+        .codigo {
+            background-color: #dddddd;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+        }
+
+        .minecraft {
+            background-color: #e5f5e5;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .minecraft label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        .minecraft input,
+        .minecraft select,
+        .minecraft textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+
+        .minecraft button {
+            background-color: #398044;
+            color: white;
+            padding: 10px;
+            border: none;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+
+        .buenas {
+            background-color: #eeeeff;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .pie {
+            background-color: #222244;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="cabecera">
+        <h1>Aprende HTML: La etiqueta FORM</h1>
+        <p>Conoce qué es, para qué sirve y cómo se utiliza.</p>
+    </div>
+
+    <div class="contenedor">
+
+        <!-- APARTADO 1 -->
+        <div class="apartado">
+            <h2>1. ¿Qué es la etiqueta FORM?</h2>
+
+            <p>
+                La etiqueta FORM sirve para crear formularios en una página web.
+                Dentro de ella podemos colocar campos donde los usuarios escriben
+                información, seleccionan opciones o pulsan botones.
+                Es muy utilizada para recoger datos de las personas.
+            </p>
+        </div>
+
+        <!-- APARTADO 2 -->
+        <div class="apartado">
+            <h2>2. ¿Para qué sirve?</h2>
+
+            <p>
+                Se utiliza para recoger información que introduce el usuario
+                y prepararla para enviarla. Por ejemplo, sirve para crear
+                formularios de registro, inicio de sesión, encuestas o mensajes.
+                Es una forma sencilla de permitir que los usuarios interactúen
+                con una página web.
+            </p>
+        </div>
+
+        <!-- APARTADO 3 -->
+        <div class="apartado">
+            <h2>3. ¿Cómo se escribe en HTML?</h2>
+
+            <p>
+                La etiqueta FORM se escribe con una etiqueta de apertura
+                &lt;form&gt; y otra de cierre &lt;/form&gt;. Dentro se colocan
+                los campos y botones del formulario. También puede tener
+                atributos que indican cómo y dónde se envían los datos.
+            </p>
+
+            <h3>Sintaxis básica:</h3>
+
+            <pre class="codigo">
+&lt;form action="pagina.php" method="post"&gt;
+    &lt;label&gt;Nombre:&lt;/label&gt;
+    &lt;input type="text" name="nombre"&gt;
+    &lt;button type="submit"&gt;Enviar&lt;/button&gt;
+&lt;/form&gt;
+            </pre>
+
+            <h3>Atributos principales de FORM:</h3>
+
+            <ul>
+                <li>
+                    <b>action:</b> indica a qué dirección se envían los datos
+                    del formulario.
+                </li>
+                <li>
+                    <b>method:</b> indica cómo se envían los datos.
+                    Puede ser GET o POST.
+                </li>
+                <li>
+                    <b>name:</b> permite dar un nombre al formulario.
+                </li>
+                <li>
+                    <b>autocomplete:</b> permite activar o desactivar las
+                    sugerencias automáticas del navegador.
+                </li>
+                <li>
+                    <b>target:</b> indica dónde se muestra la respuesta
+                    después de enviar el formulario.
+                </li>
+            </ul>
+
+            <p>
+                <b>Importante:</b> GET suele enviar los datos en la dirección
+                de la página, mientras que POST los envía en el cuerpo de la
+                petición. Ninguno de los dos métodos guarda los datos por sí solo.
+            </p>
+        </div>
+
+       ;/label&gt;
+    &lt;select id="modo" name="modo"&gt;
+        &lt;option value="supervivencia"&gt;Supervivencia&lt;/option&gt;
+        &lt;option value="creativo"&gt;Creativo&lt;/option&gt;
+        &lt;option value="aventura"&gt;Aventura&lt;/option&gt;
+    &lt;/select&gt;
+
+    &lt;label for="comentario"&gt;Comentario:&lt;/label&gt;
+    &lt;textarea id="comentario" name="comentario"
+    rows="4" placeholder="Escribe algo..."&gt;&lt;/textarea&gt;
+
+    &lt;button type="submit"&gt;Enviar inscripción&lt;/button&gt;
+ <!-- APARTADO 4 -->
+      <h2>4. Ejemplo práctico: Inscripción a Minecraft</h2>
+
+            <p>
+                Ahora vamos a utilizar la etiqueta FORM para crear
+                un formulario de inscripción a Minecraft. Los usuarios
+                podrán escribir su nombre, su correo electrónico,
+                elegir su modo de juego y añadir un comentario.
+            </p>
+
+            <div class="minecraft">
+
+                <h2>Formulario de inscripción</h2>
+
+                <form action="#" method="get">
+
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre"
+                    name="nombre" placeholder="Escribe tu nombre"
+                    required>
+
+                    <label for="correo">Correo electrónico:</label>
+                    <input type="email" id="correo"
+                    name="correo" placeholder="ejemplo@gmail.com"
+                    required>
+
+                    <label for="modo">Modo de juego favorito:</label>
+                    <select id="modo" name="modo">
+                        <option value="supervivencia">Supervivencia</option>
+                        <option value="creativo">Creativo</option>
+                        <option value="aventura">Aventura</option>
+                    </select>
+
+                    <label for="comentario">Comentario:</label>
+                    <textarea id="comentario" name="comentario"
+                    rows="4" placeholder="Escribe algo..."></textarea>
+
+                    <button type="submit">Enviar inscripción</button>
+
+                </form>
+
+            </div>
+
+            <p>
+                En este ejemplo hemos utilizado FORM para agrupar
+                todos los campos del formulario. También hemos
+                utilizado INPUT para introducir datos, SELECT
+                para elegir una opción, TEXTAREA para escribir
+                comentarios y BUTTON para enviar la información.
+            </p>
+        </div>
+
+
+    <!-- APARTADO 5 -->
+        <div class="apartado">
+            <h2>5. Buenas prácticas de uso</h2>
+
+            <div class="buenas">
+                <ul>
+                    <li>Utilizar LABEL para identificar cada campo.</li>
+                    <li>Elegir el tipo de INPUT adecuado para cada dato.</li>
+                    <li>Usar REQUIRED cuando un campo sea obligatorio.</li>
+                    <li>Organizar los campos para que el formulario sea fácil de entender.</li>
+                    <li>Comprobar los datos recibidos también en el servidor.</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="pie">
+        Trabajo de HTML - Etiqueta FORM
+    </div>
+
+</body>
+</html>

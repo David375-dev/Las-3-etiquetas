@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aprender HTML - Etiqueta DIV</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #eeeeee;
+            margin: 0;
+        }
+
+        .cabecera {
+            background-color: #222244;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .contenedor {
+            background-color: white;
+            margin: 25px;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .apartado {
+            background-color: #f0f0ff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #222244;
+        }
+
+        .codigo {
+            background-color: #222222;
+            color: #00ff99;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: monospace;
+        }
+
+        .minecraft {
+            background-color: #d7edce;
+            padding: 20px;
+            border: 2px solid #477c36;
+            border-radius: 8px;
+        }
+
+        .pie {
+            background-color: #222244;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- CABECERA -->
+    <div class="cabecera">
+        <h1>Aprende HTML: La etiqueta DIV</h1>
+        <p>Conoce qué es, para qué sirve y cómo se utiliza.</p>
+    </div>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="contenedor">
+
+        <!-- APARTADO 1 -->
+        <div class="apartado">
+            <h2>1. ¿Qué es la etiqueta DIV?</h2>
+
+            <p>
+                La etiqueta DIV es una de las etiquetas más utilizadas
+                en HTML. Su función principal es crear un bloque o
+                contenedor donde podemos agrupar diferentes elementos
+                de una página web, como títulos, textos, imágenes o
+                botones. Por sí sola no cambia el aspecto del contenido,
+                sino que sirve para organizarlo y mantenerlo ordenado.
+                Podemos imaginar que un DIV es como una caja en la que
+                guardamos diferentes objetos. En una página web,
+                esos objetos serían los distintos elementos que aparecen
+                en ella.
+            </p>
+        </div>
+
+        <!-- APARTADO 2 -->
+        <div class="apartado">
+            <h2>2. ¿Para qué sirve la etiqueta DIV?</h2>
+
+            <p>
+                La etiqueta DIV sirve principalmente para dividir
+                y organizar el contenido de una página web en diferentes
+                secciones. Por ejemplo, podemos utilizarla para crear
+                una cabecera, una zona de información, una tarjeta
+                o un pie de página. También permite aplicar estilos
+                mediante CSS, como cambiar el color de fondo, añadir
+                bordes, separar los elementos o redondear las esquinas.
+                De esta manera podemos conseguir que una página web
+                tenga un aspecto más ordenado, atractivo y fácil de
+                entender. Además, podemos colocar varios DIV dentro
+                de otro DIV para crear estructuras más completas.
+            </p>
+        </div>
+
+        <!-- APARTADO 3 -->
+        <div class="apartado">
+            <h2>3. ¿Cómo se escribe en HTML?</h2>
+
+            <p>
+                Para utilizar la etiqueta DIV tenemos que escribir
+                una etiqueta de apertura y otra de cierre. Todo lo
+                que queramos agrupar debe estar colocado entre ellas.
+                La etiqueta de apertura es DIV y la de cierre lleva
+                una barra delante: /DIV.
+            </p>
+
+            <div class="codigo">
+                &lt;div&gt;<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;Aquí escribimos el contenido<br>
+                &lt;/div&gt;
+            </div>
+
+            <p>
+                También podemos añadir una clase para identificar
+                el DIV y darle un diseño diferente utilizando CSS.
+            </p>
+
+            <div class="codigo">
+                &lt;div class="tarjeta"&gt;<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&lt;h2&gt;Mi título&lt;/h2&gt;<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;Mi texto&lt;/p&gt;<br>
+                &lt;/div&gt;
+            </div>
+        </div>
+
+        <!-- APARTADO 4 -->
+        <div class="apartado">
+            <h2>4. Ejemplo práctico: Minecraft</h2>
+
+            <p>
+                Ahora vamos a utilizar la etiqueta DIV para crear
+                una tarjeta informativa sobre un videojuego.
+                Dentro de esta caja vamos a colocar un título,
+                una descripción y un botón.
+            </p>
+
+            <div class="minecraft">
+                <h2>Minecraft</h2>
+
+                <p>
+                    Minecraft es un videojuego en el que los jugadores
+                    pueden construir, explorar y crear sus propios
+                    mundos utilizando diferentes bloques.
+                </p>
+
+                <button>Ver videojuego</button>
+            </div>
+
+            <p>
+                En este ejemplo hemos utilizado un DIV para agrupar
+                toda la información de Minecraft dentro de una misma
+                tarjeta. Después, mediante CSS, hemos cambiado su
+                fondo a verde, añadido un borde y redondeado las
+                esquinas para mejorar su apariencia.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- PIE DE PAGINA -->
+    <div class="pie">
+        <p>Trabajo de HTML - Etiqueta DIV</p>
+    </div>
+
+</body>
+</html>
+
+        

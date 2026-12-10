@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aprender HTML - Etiqueta SPAN</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            background-color: #eeeeee;
+            margin: 0;
+        }
+
+        .cabecera {
+            background-color: #222244;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .contenedor {
+            background-color: white;
+            margin: 25px;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .apartado {
+            background-color: #f0f0ff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #222244;
+        }
+
+        .codigo {
+            background-color: #222222;
+            color: #00ff99;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: monospace;
+        }
+
+        .minecraft {
+            background-color: #d7edce;
+            padding: 20px;
+            border: 2px solid #477c36;
+            border-radius: 8px;
+        }
+
+        .verde {
+            color: green;
+            font-weight: bold;
+        }
+
+        .rojo {
+            color: red;
+            font-weight: bold;
+        }
+
+        .azul {
+            color: blue;
+            font-weight: bold;
+        }
+
+        .pie {
+            background-color: #222244;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- CABECERA -->
+    <div class="cabecera">
+        <h1>Aprende HTML: La etiqueta SPAN</h1>
+        <p>Conoce qué es, para qué sirve y cómo se utiliza.</p>
+    </div>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="contenedor">
+
+        <!-- APARTADO 1 -->
+        <div class="apartado">
+            <h2>1. ¿Qué es la etiqueta SPAN?</h2>
+
+            <p>
+                La etiqueta SPAN es una etiqueta de HTML que permite
+                seleccionar una parte concreta de un texto. Se utiliza
+                para identificar palabras o frases dentro de un párrafo.
+                Por sí sola no cambia el aspecto del contenido, sino que
+                permite modificarlo utilizando CSS. Es muy útil para
+                destacar pequeñas partes de una página web.
+            </p>
+        </div>
+
+        <!-- APARTADO 2 -->
+        <div class="apartado">
+            <h2>2. ¿Para qué sirve la etiqueta SPAN?</h2>
+
+            <p>
+                La etiqueta SPAN sirve para modificar partes concretas
+                de un texto sin afectar al resto del contenido. Por
+                ejemplo, permite cambiar el color de una palabra,
+                ponerla en negrita o modificar su tamaño. También ayuda
+                a destacar información importante dentro de un párrafo.
+                Se utiliza principalmente para personalizar pequeños
+                detalles de una página web.
+            </p>
+        </div>
+
+        <!-- APARTADO 3 -->
+        <div class="apartado">
+            <h2>3. ¿Cómo se escribe en HTML?</h2>
+
+            <p>
+                Para utilizar SPAN necesitamos una etiqueta de apertura
+                y otra de cierre. Primero escribimos &lt;span&gt; y
+                después colocamos el texto que queremos modificar.
+                Para terminar, escribimos &lt;/span&gt;, que indica
+                el cierre de la etiqueta. También podemos añadir una
+                clase para cambiar su apariencia mediante CSS.
+            </p>
+
+            <div class="codigo">
+                &lt;span&gt;Texto que queremos destacar&lt;/span&gt;
+            </div>
+
+            <p>
+                También podemos añadir una clase para cambiar el
+                aspecto de una palabra.
+            </p>
+
+            <div class="codigo">
+                &lt;span class="verde"&gt;Minecraft&lt;/span&gt;
+            </div>
+        </div>
+
+        <!-- APARTADO 4 -->
+        <div class="apartado">
+            <h2>4. Ejemplo práctico: Minecraft</h2>
+
+            <p>
+                Ahora vamos a utilizar la etiqueta SPAN para destacar
+                algunas palabras dentro de un mismo párrafo. Utilizaremos
+                diferentes colores para que se puedan distinguir
+                fácilmente.
+            </p>
+
+            <div class="minecraft">
+
+                <h2>Minecraft</h2>
+
+                <p>
+                    Minecraft es un videojuego donde puedes
+                    <span class="verde">construir</span>,
+                    <span class="rojo">explorar</span> y
+                    <span class="azul">crear</span>
+                    tus propios mundos utilizando bloques.
+                </p>
+
+                <p>
+                    Cada palabra tiene un color diferente
+                    gracias a la etiqueta SPAN y a los estilos CSS.
+                </p>
+
+            </div>
+
+            <p>
+                En este ejemplo hemos utilizado tres etiquetas
+                SPAN para seleccionar las palabras construir,
+                explorar y crear. Después, mediante CSS, hemos
+                cambiado el color de cada palabra sin modificar
+                el resto del párrafo.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- PIE DE PAGINA -->
+    <div class="pie">
+        <p>Trabajo de HTML - Etiqueta SPAN</p>
+    </div>
+
+</body>
+</html>
